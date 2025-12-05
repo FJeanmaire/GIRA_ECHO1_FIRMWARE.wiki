@@ -1,3 +1,3 @@
 # 🛠️ Connectique du contrôleur MIDI GIRA
 
-![Test](https://ibb.co/Rmdk64Y/Controller1.png)
+![Test](https://i.ibb.co/dqxwpJj/Controller1.png)
