@@ -23,5 +23,5 @@
 - 📜 [Liste complète des CC](Liste-complète-des-CC)
 
 ## 🛠️ Mise à jour & Maintenance
-- ⬆️ [Mise à jour du contrôleur MIDI GIRA](Mise-%C3%A0-jour-du-contrôleur-MIDI-GIRA)
+- ⬆️ [Mise à jour du contrôleur MIDI GIRA](Mise-à-jour-du-contrôleur-MIDI-GIRA-ÉCHO-1)
 - ⬆️ [Mise à jour de l'application GIRA Config](https://github.com/FJeanmaire/GIRA_ECHO1_GUI/wiki/Mise-%C3%A0-jour-de-l'application-GIRA-Config)
