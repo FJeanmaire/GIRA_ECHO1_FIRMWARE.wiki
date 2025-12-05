@@ -9,11 +9,11 @@ Chaque encodeur rotatif :
 
 ## Types de commandes
 
-- CMD_NONE
-- [[CMD_NOTE_ON]]
-- [[CMD_CC]]
-- [[CMD_CHANNEL_AT]]
-- [[CMD_PITCH_BEND]]
+- NONE
+- [[Note ON]]
+- [[CC]]
+- [[Aftertouch]]
+- [[Pitch Bend]]
 
 ---
 
