@@ -15,7 +15,7 @@
 
 - Utilise l'application Gira Config pour mettre à jour votre contrôleur MIDI GIRA ÉCHO 1
  
-  → Voir : [[Mise à jour du Contrôleur MIDI]]
+  → Voir : [[Mise à jour du contrôleur MIDI GIRA ÉCHO 1]]
 
 ---
 
