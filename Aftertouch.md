@@ -4,7 +4,7 @@
 La commande **Channel Aftertouch** (appelée aussi *Channel Pressure*) envoie une information de **pression globale** appliquée à l’ensemble du canal MIDI.  
 Contrairement à l’Aftertouch polyphonique, ici **une seule valeur** contrôle tous les sons joués sur le canal.
 
-Sur l’ECHO-1, lorsqu’un encodeur est configuré en *Channel Aftertouch*, tourner l’encodeur permet de moduler la pression envoyée, ce qui peut influer sur :
+Sur GIRA ÉCHO 1, lorsqu’un encodeur est configuré en *Channel Aftertouch*, tourner l’encodeur permet de moduler la pression envoyée, ce qui peut influer sur :
 - la brillance,
 - le vibrato,
 - la profondeur d’un effet,
