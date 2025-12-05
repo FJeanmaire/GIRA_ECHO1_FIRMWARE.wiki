@@ -17,26 +17,18 @@
 
 ---
 
-## Démarrage du logiciel de paramétrage GIRA Config
+## Logiciel de paramétrage GIRA Config
 
-* Télécharger le fichier d'installation :
-> * Windows : [GiraConfig.exe](https://github.com/FJeanmaire/GIRA_ECHO1_GUI/releases/download/1.0.0/GiraConfig.exe)
-> * Mac : [GiraConfig.app.zip](https://github.com/FJeanmaire/GIRA_ECHO1_GUI/releases/download/1.0.0/GiraConfig.app.zip)
+→ Voir : [GIRA Config](https://github.com/FJeanmaire/GIRA_ECHO1_GUI/wiki/Application-GIRA-Config)
 
-* Lancer le logiciel :
-> * Windows : Lancer le fichier `GiraConfig.exe` puis suivre la procédure d'installation
-> * Mac : 
->> * Ouvrir `GiraConfig.app.zip` afin d'en extraire l'applicatif `GiraConfig.app`
->> * Lancer `GiraConfig.app`
-
-
-  → Voir : [[Firmware Update (OTA)]]
+## Mise à jour logiciel :
+→ Voir : [[Mise à jour]]
 
 ---
 
 ## Configuration
 
-Tu peux configurer presque tout via SysEx :
+Le contrôleur MIDI GIRA est hautement configurable :
 
 - Type MIDI : CC / NoteOn / Aftertouch / Pitch Bend
 - Bank active  
