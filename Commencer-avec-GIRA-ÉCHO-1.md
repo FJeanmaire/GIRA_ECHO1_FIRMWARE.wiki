@@ -37,4 +37,5 @@ Tu peux configurer de nombreux paramètres de ton contrôleur MIDI :
 - Fade / modes d’affichage
 
 → Voir : [[Encoders & Banks]]
+
 → Voir : [[LED Rings]]
