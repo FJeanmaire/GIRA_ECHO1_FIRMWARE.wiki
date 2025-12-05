@@ -11,7 +11,7 @@ Chaque encodeur rotatif :
 
 - NONE
 - [[Note ON]]
-- [[CC]]
+- [[MIDI Control Change (CC)]]
 - [[Aftertouch]]
 - [[Pitch Bend]]
 
