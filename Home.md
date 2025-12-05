@@ -1,6 +1,6 @@
-# 🎛️ GIRA – MIDI Controller
+# 🎛️ GIRA ÉCHO 1 – MIDI Controller
 
-Bienvenue dans la documentation officielle du contrôleur **GIRA**.
+Bienvenue dans la documentation officielle du contrôleur **GIRA ÉCHO 1**.
 
 Ce Wiki regroupe toutes les informations liées :
 
@@ -12,7 +12,7 @@ Ce Wiki regroupe toutes les informations liées :
 
 ## 🚀 Présentation rapide
 
-GIRA est un contrôleur MIDI compact et puissant, conçu pour une utilisation avec :
+GIRA ÉCHO 1 est un contrôleur MIDI compact et puissant, conçu pour une utilisation avec :
 
 - Synthétiseurs  
 - Effets hardware  
@@ -34,7 +34,7 @@ GIRA est un contrôleur MIDI compact et puissant, conçu pour une utilisation av
 
 ## 📄 Pages principales
 
-- [[Commencer avec GIRA]]
+- [[Commencer avec GIRA ÉCHO 1]]
 - [[Connectique]]
 - [[Alimentation]]
 - [[Encoders & Banks]]
