@@ -7,3 +7,6 @@
 - [🔌 Connectique](Connectique)
 
 ✨ *Merci d’utiliser GIRA. Bonne création !*
+🤝 Contribuer : Proposez des améliorations
+⭐ Si vous aimez GIRA, partagez-le autour de vous !  
+🎚️ *Play. Map. Create.*
