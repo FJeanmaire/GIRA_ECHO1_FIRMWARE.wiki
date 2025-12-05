@@ -1,7 +1,7 @@
 # 🎹 Commande MIDI – Note On
 
 La commande **Note On** permet d’envoyer une *note MIDI* avec une **hauteur (pitch)** et une **vélocité**.  
-Sur l’ECHO-1, un encodeur configuré en *Note On* agit comme un **déclencheur de note** : il peut envoyer une note fixe ou dynamique selon votre configuration.
+Sur le contrôleur MIDI GIRA ÉCHO 1, un encodeur configuré en *Note On* agit comme un **déclencheur de note** : il peut envoyer une note fixe ou dynamique selon votre configuration.
 
 Cette commande est couramment utilisée pour :
 - déclencher des sons de batterie ou percussions  
