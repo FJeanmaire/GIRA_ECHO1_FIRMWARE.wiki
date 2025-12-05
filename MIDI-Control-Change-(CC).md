@@ -23,7 +23,7 @@ Quelques exemples courants :
 | 64 | Sustain Pedal      |
 | 74 | Filtre (Cutoff)    |
 
-[[Liste complète des CC]]
+→ Voir : [[Liste complète des CC]]
 
 Chaque synthétiseur possède sa propre table de CC — référez-vous à sa documentation.
 
