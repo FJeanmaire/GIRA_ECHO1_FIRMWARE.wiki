@@ -21,13 +21,13 @@
 
 ## Configuration
 
-Tu peux configurer presque tout via SysEx :
+Tu peux configurer de nombreux paramètres de ton contrôleur MIDI :
 
 - Type MIDI : CC / NoteOn / Aftertouch / Pitch Bend
 - Bank active  
 - Valeur min/max  
 - Couleurs LED (front/back)
-- Step & acceleration
+- Step & accélération
 - Fade / modes d’affichage
 
-→ Voir : [[SysEx Protocol]]
+→ Voir : [[Encoders & Banks]]
