@@ -36,6 +36,7 @@ GIRA est un contrôleur MIDI compact et puissant, conçu pour une utilisation av
 
 - [[Commencer avec GIRA]]
 - [[Connectique]]
+- [[Alimentation]]
 - [[Encoders & Banks]]
 - [[LED Rings]]
 - [[Mise à jour logiciel]]
