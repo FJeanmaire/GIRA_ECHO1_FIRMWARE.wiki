@@ -5,8 +5,8 @@ Bienvenue dans la documentation officielle du contrôleur **GIRA**.
 Ce Wiki regroupe toutes les informations liées :
 
 - aux **encodeurs et LED rings**
-- à l'**application Qt** pour la configuration
-- à la **mise à jour firmware (OTA)**
+- à l'**application GIRA Config** pour la configuration
+- à la **mise à jour logiciel**
 
 ---
 
