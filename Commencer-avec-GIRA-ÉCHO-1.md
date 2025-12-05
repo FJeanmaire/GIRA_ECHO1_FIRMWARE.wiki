@@ -11,11 +11,17 @@
 
 ---
 
-## Mise à jour du firmware
+## Mise à jour du Contrôleur GIRA ÉCHO 1
 
 - Utilise l'application Gira Config pour mettre à jour votre contrôleur MIDI GIRA ÉCHO 1
  
   → Voir : [[Mise à jour du Contrôleur MIDI]]
+
+---
+
+## Mise à jour de l'application Gira Config
+
+→ Voir : [Mise à jour de l'application GIRA Config](https://github.com/FJeanmaire/GIRA_ECHO1_GUI/wiki/Mise-%C3%A0-jour-de-l'application-GIRA-Config)
 
 ---
 
@@ -31,3 +37,4 @@ Tu peux configurer de nombreux paramètres de ton contrôleur MIDI :
 - Fade / modes d’affichage
 
 → Voir : [[Encoders & Banks]]
+→ Voir : [[LED Rings]]
