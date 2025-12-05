@@ -40,6 +40,6 @@ GIRA ÉCHO 1 est un contrôleur MIDI compact et puissant, conçu pour une utilis
 - [[Encoders & Banks]]
 - [[LED Rings]]
 - [[Mise à jour du contrôleur MIDI GIRA ÉCHO 1]]
-- [[Mise à jour de l'application GIRA Config]]
+- [Mise à jour de l'application GIRA Config](https://github.com/FJeanmaire/GIRA_ECHO1_GUI/wiki/Mise-%C3%A0-jour-de-l'application-GIRA-Config)
 - [Application GIRA Config](https://github.com/FJeanmaire/GIRA_ECHO1_GUI/wiki/Application-GIRA-Config)
 - [Sauvegarde & Factory Reset](https://github.com/FJeanmaire/GIRA_ECHO1_GUI/wiki/Sauvegarde-&-Factory-Reset)
