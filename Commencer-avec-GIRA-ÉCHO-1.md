@@ -17,6 +17,12 @@
 
 ---
 
+## Logiciel de paramétrage GIRA Config
+
+→ Voir : [GIRA Config](https://github.com/FJeanmaire/GIRA_ECHO1_GUI/wiki/Application-GIRA-Config)
+
+---
+
 ## Mise à jour du Contrôleur GIRA ÉCHO 1
 
 - Utilise l'application Gira Config pour mettre à jour votre contrôleur MIDI GIRA ÉCHO 1
