@@ -3,7 +3,7 @@
 La commande **Control Change (CC)** permet d’envoyer des valeurs MIDI continues comprises entre **0 et 127**.  
 C’est l’un des messages les plus utilisés pour contrôler des paramètres de synthétiseurs : filtres, effets, enveloppes, modulation, panoramique, etc.
 
-L’ECHO-1 permet de personnaliser entièrement le comportement d’un encodeur configuré en CC.
+GIRA ÉCHO 1 permet de personnaliser entièrement le comportement d’un encodeur configuré en CC.
 
 ---
 
