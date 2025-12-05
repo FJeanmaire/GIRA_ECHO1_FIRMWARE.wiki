@@ -4,7 +4,7 @@ Cette page explique simplement comment mettre à jour :
 
 - **le firmware du contrôleur GIRA**  
 
-L'application GIRA Config possèdent :  
+L'application GIRA Config possède :  
 ✔ Détection automatique de nouvelle version  
 ✔ Vérification manuelle possible  
 ✔ Téléchargement automatique  
