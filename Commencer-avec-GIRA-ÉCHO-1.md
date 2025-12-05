@@ -1,4 +1,10 @@
-# ▶️ Getting Started
+# ▶️ Commencer avec GIRA
+
+## Alimentation
+
+→ Voir : [[Alimentation]]
+
+---
 
 ## Connexion
 
