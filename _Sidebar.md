@@ -5,6 +5,9 @@
 
 ## 🎹 Utilisation & Premiers pas
 - 🎚️ [Commencer avec GIRA ÉCHO 1](Commencer-avec-GIRA-ÉCHO-1)
+- 🎚️ [Installation Gira Config](https://github.com/FJeanmaire/GIRA_ECHO1_GUI/wiki/Installation-Gira-Config)
+- 🎚️ [Application GIRA Config](https://github.com/FJeanmaire/GIRA_ECHO1_GUI/wiki/Application-GIRA-Config)
+- 🎚️ [Sauvegarde & Factory Reset](https://github.com/FJeanmaire/GIRA_ECHO1_GUI/wiki/Sauvegarde-&-Factory-Reset)
 
 ## 🔌 Matériel & Connectique
 - ⚡ [Alimentation](Alimentation)
@@ -21,3 +24,4 @@
 
 ## 🛠️ Mise à jour & Maintenance
 - ⬆️ [Mise à jour du contrôleur MIDI GIRA](Mise-à-jour-du-contrôleur-MIDI-GIRA)
+- ⬆️ [Mise à jour de l'application GIRA Config](https://github.com/FJeanmaire/GIRA_ECHO1_GUI/wiki/Mise-%C3%A0-jour-de-l'application-GIRA-Config)
