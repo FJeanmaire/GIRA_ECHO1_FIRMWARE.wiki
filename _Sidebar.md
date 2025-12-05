@@ -4,7 +4,6 @@
 - [Home](Home)
 
 ## 🎹 Utilisation & Premiers pas
-- 🎛️ [Commencer avec GIRA](Commencer-avec-GIRA)
 - 🎚️ [Commencer avec GIRA ÉCHO 1](Commencer-avec-GIRA-ÉCHO-1)
 
 ## 🔌 Matériel & Connectique
